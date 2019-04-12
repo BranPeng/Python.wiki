@@ -15,3 +15,5 @@ Welcome to the Python wiki!
 [python爬虫---代理池](https://blog.csdn.net/jesszen/article/details/80940577)
 
 [python 代理服务器、伪装浏览器、get和post请求的使用方法、urllib库以及抓包处理的使用详解](https://blog.csdn.net/qq_24726509/article/details/82079471)
+
+[教你分分钟学会用python爬虫框架Scrapy爬取心目中的女神](https://www.cnblogs.com/wanghzh/p/5824181.html)
