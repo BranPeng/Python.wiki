@@ -13,3 +13,5 @@ Welcome to the Python wiki!
 [Python 使用 requests、urllib 完成代理服务器的设置](https://blog.csdn.net/lw_power/article/details/77946852)
 
 [python爬虫---代理池](https://blog.csdn.net/jesszen/article/details/80940577)
+
+[python 代理服务器、伪装浏览器、get和post请求的使用方法、urllib库以及抓包处理的使用详解](https://blog.csdn.net/qq_24726509/article/details/82079471)
